@@ -1,27 +1,28 @@
 # Olá, me chamo Lídia! ✨
 
-Sou mestre em Engenharia Agrícola e desenvolvedora em formação na área de tecnologia, com interesse em desenvolvimento de software, análise de dados e soluções que gerem impacto real.
+Sou mestra em Engenharia Agrícola e desenvolvedora em formação, com experiência em sensoriamento remoto, geoprocessamento e análise de dados ambientais. Minha trajetória acadêmica envolve o processamento de dados geoespaciais, modelagem hidrológica e aplicação de métodos computacionais para estudos ambientais.
 
-Minha trajetória acadêmica me proporcionou uma visão analítica, pensamento crítico e experiência com pesquisa, resolução de problemas e interpretação de dados — habilidades que hoje aplico na construção de soluções tecnológicas e no aprendizado contínuo em programação.
+Atualmente, amplio minha formação em Ciência de Dados e desenvolvimento de software, explorando a integração entre programação, análise de dados e geotecnologias para criação de soluções baseadas em dados.
 
-Atualmente, desenvolvo projetos para fortalecer meu portfólio, aprimorando conhecimentos em desenvolvimento web, análise de dados, automação e boas práticas de engenharia de software.
+Minha experiência em pesquisa me proporcionou habilidades em resolução de problemas, pensamento analítico, automação de processos e interpretação de informações complexas — competências que aplico tanto em projetos tecnológicos quanto científicos.
 
 ## 🚀 O que você vai encontrar por aqui
 
-- Projetos acadêmicos e pessoais
-- Estudos em programação e tecnologia
-- Aplicações envolvendo dados e automação
-- Minha evolução na área de desenvolvimento de software
+- Projetos de análise e visualização de dados
+- Aplicações envolvendo Python, ciência de dados e automação
+- Estudos em desenvolvimento web e engenharia de software
+- Projetos acadêmicos relacionados a dados ambientais e geoespaciais
 
 ## 📚 Atualmente estudando
 
+- Ciência de Dados e análise de dados com Python
 - Desenvolvimento Full Stack (JavaScript, React e Node.js)
-- Python e Ciência de Dados
-- Computação em nuvem
+- Banco de dados e computação em nuvem
+- Boas práticas de desenvolvimento de software
 
 ## 🌱 Objetivo
 
-Construir uma carreira sólida em tecnologia, unindo minha experiência em pesquisa e análise de dados com criatividade, desenvolvimento de soluções e aprendizado constante.
+Construir soluções tecnológicas baseadas em dados, integrando conhecimentos de ciência, programação e desenvolvimento de software.
 
 
 ### 📩 Contato 
