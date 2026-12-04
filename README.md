@@ -1,36 +1,44 @@
 # Olá, me chamo Lídia! ✨
 
-Sou graduanda em Ciência de Dados e venho construindo minha trajetória em tecnologia por meio de projetos de análise de dados, desenvolvimento de software e aplicações web.
+Sou graduanda em Ciência de Dados, mestra em Engenharia Agrícola e bacharela em Engenharia Agrícola e Ambiental. Estou construindo minha trajetória em tecnologia, conectando minha experiência em pesquisa científica e análise de dados ao desenvolvimento de soluções computacionais.
 
-Tenho experiência com Python, SQL, JavaScript, React, HTML, CSS, Git/GitHub e ferramentas de análise de dados, além de uma formação anterior em pesquisa científica que contribuiu para desenvolver meu pensamento analítico, organização e capacidade de resolver problemas complexos.
+Tenho experiência com análise e processamento de dados ambientais e geoespaciais, além de conhecimentos em Python, SQL, JavaScript e desenvolvimento web. Também venho explorando aplicações de Inteligência Artificial, incluindo sistemas multiagentes, RAG e ferramentas para integração de modelos de linguagem.
 
-Atualmente, estou ampliando meus conhecimentos em ciência de dados, desenvolvimento Full Stack e engenharia de dados, buscando transformar aprendizado técnico em projetos práticos.
+Minha trajetória acadêmica contribuiu para desenvolver meu pensamento analítico, autonomia na resolução de problemas e capacidade de trabalhar com dados em contextos complexos.
 
 ## 🚀 O que você vai encontrar por aqui
 
 - Projetos de análise e visualização de dados
 - Aplicações com Python e SQL
 - Projetos de desenvolvimento web com JavaScript e React
-- Estudos e exercícios de programação
-- Projetos acadêmicos e pessoais voltados à tecnologia
+- Estudos e experimentos com Inteligência Artificial
+- Projetos envolvendo dados ambientais e geoespaciais
+- Exercícios e projetos desenvolvidos durante minha formação em tecnologia
 
 ## 🛠️ Tecnologias e ferramentas
 
-**Dados:** Python, SQL, MySQL, Power BI, Excel  
-**Desenvolvimento:** JavaScript, React, HTML, CSS  
-**Versionamento:** Git e GitHub
+**Programação:** Python, SQL, JavaScript
+
+**Desenvolvimento Web:** React, HTML, CSS
+
+**Dados:** MySQL, Power BI, Excel
+
+**Inteligência Artificial:** LangChain, LangGraph, RAG, MCP
+
+**Ferramentas:** Git, GitHub, QGIS, Google Earth Engine
 
 ## 📚 Atualmente estudando
 
-- Ciência de Dados
-- Desenvolvimento Full Stack
-- Banco de dados
-- Engenharia de Dados
-- Boas práticas de desenvolvimento de software
+- Ciência de Dados e análise de dados
+- Desenvolvimento de software
+- Inteligência Artificial e sistemas multiagentes
+- Integração de APIs e ferramentas
+- Boas práticas de desenvolvimento e versionamento
 
 ## 🌱 Objetivo
 
-Consolidar minha carreira em tecnologia, especialmente nas áreas de dados e desenvolvimento de software, construindo soluções úteis, organizadas e orientadas por dados.
+Desenvolver soluções tecnológicas que unam análise de dados, desenvolvimento de software e Inteligência Artificial. Busco oportunidades para continuar aprendendo, colaborar em projetos e transformar conhecimento técnico em aplicações práticas.
+
 
 ### 📩 Contato 
 
